@@ -1,0 +1,6 @@
+SELECT product_name,
+SUM(quantity) AS total_quantity
+FROM superstore
+GROUP BY product_name
+ORDER BY total_quantity DESC
+LIMIT 10;

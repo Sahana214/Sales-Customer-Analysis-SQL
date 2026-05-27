@@ -1,0 +1,2 @@
+SELECT * FROM superstore
+LIMIT 10;
